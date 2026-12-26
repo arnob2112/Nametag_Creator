@@ -1,4 +1,13 @@
+<<<<<<< HEAD
 Flask==2.2.5
 python-docx==0.8.11
 xhtml2pdf==0.2.8
 gunicorn
+=======
+flask~=2.2.5
+requests~=2.31.0
+Flask-RESTful==0.3.10
+gunicorn
+python-docx
+docx2pdf
+>>>>>>> 740b03a (updated)
